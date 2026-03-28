@@ -1,0 +1,23 @@
+<svg viewBox="0 0 380 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8963E"/>
+      <stop offset="100%" stop-color="#8B6914"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized B with house shape -->
+  <g transform="translate(10, 5)">
+    <!-- Vertical bar of B -->
+    <rect x="8" y="0" width="8" height="90" rx="1" fill="url(#goldGrad)"/>
+    <!-- Top curve of B -->
+    <path d="M 16 0 L 16 8 Q 50 8 50 22 Q 50 36 16 40 L 16 0 Z" fill="url(#goldGrad)"/>
+    <!-- House/roof at bottom -->
+    <path d="M 16 44 L 40 62 L 16 80 Z" fill="url(#goldGrad)" opacity="0.85"/>
+    <!-- Bottom connector -->
+    <rect x="16" y="80" width="0" height="10" fill="url(#goldGrad)"/>
+  </g>
+  <!-- BRIANI text -->
+  <text x="80" y="48" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="38" fill="#FFFFFF" letter-spacing="4">BRIANI</text>
+  <!-- IMOVEIS text -->
+  <text x="80" y="80" font-family="'Lato', 'Helvetica Neue', sans-serif" font-weight="400" font-size="22" fill="#E8D5B0" letter-spacing="6">IMÓVEIS</text>
+</svg>
